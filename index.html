@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Piyush Agrawal - Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <header>
+    <nav>
+      <h1 class="logo">Piyush Agrawal</h1>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Hello, I'm <span>Piyush Agrawal</span></h2>
+      <p>Passionate Developer skilled in C++ and Web Technologies.</p>
+      <button onclick="scrollToSection('contact')">Hire Me</button>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am a developer with a strong foundation in problem-solving and programming.
+      My expertise lies in C++  and Web Technologies. I enjoy building 
+      user-friendly applications and solving real-world problems through code.
+    </p>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-container">
+      <div class="skill">C++</div>
+      <div class="skill">Python</div>
+      <div class="skill">Web Technologies</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">HTML & CSS</div>
+      <div class="skill">Problem Solving</div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project-card">
+      <h3>Portfolio Website</h3>
+      <p>A personal portfolio website built using HTML, CSS, and JavaScript.</p>
+    </div>
+    <div class="project-card">
+      <h3>Python Automation</h3>
+      <p>Automated tasks using Python scripting for efficiency and productivity.</p>
+    </div>
+  </section>
+
+  <!-- Contact Section
+  <section id="contact">
+  <h2>Contact</h2>
+  <form action="https://formsubmit.co/piyushri9876@gmail.com" method="POST">
+  
+    <input type="hidden" name="_next" value="http://localhost/index.html">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <textarea name="message" placeholder="Your Message" required></textarea>
+    <button type="submit">Send</button>
+  </form>
+</section> -->
+
+<div id="contact">
+    <form action="https://formsubmit.co/piyushri9876@gmail.com" method="POST">
+      <!-- Disable captcha -->
+      <input type="hidden" name="_captcha" value="false">
+      <!-- Redirect after submission -->
+      <input type="hidden" name="_next" value="http://127.0.0.1:5500/index.html">
+      <!-- Custom subject -->
+      <input type="hidden" name="_subject" value="New Portfolio Contact Form Submission">
+
+      <div class="form-group">
+        <input type="text" name="name" placeholder="Your Name" required>
+      </div>
+
+      <div class="form-group">
+        <input type="email" name="email" placeholder="Your Email" required>
+      </div>
+
+      <div class="form-group">
+        <input type="text" name="subject" placeholder="Subject" required>
+      </div>
+
+      <div class="form-group">
+        <textarea name="message" placeholder="Your Message" rows="6" required></textarea>
+      </div>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+
+  <footer>
+    <p>© 2025 Piyush Agrawal. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
